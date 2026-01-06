@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "679810508610",
+    "project_id": "ariftama-tekindo-d371a",
+    "storage_bucket": "ariftama-tekindo-d371a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:679810508610:android:86130c4cbd5c6f9bca8adb",
+        "android_client_info": {
+          "package_name": "com.example.android_ariftama"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBKe16GdMUx9wbdMvcnZEZj4jSAFdS2X60"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
